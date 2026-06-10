@@ -1,0 +1,111 @@
+{
+  "class_counts": [
+    4643,
+    4695,
+    358,
+    656,
+    142,
+    526
+  ],
+  "n_train_files": 11020,
+  "n_features": 238,
+  "baseline_majority": 0.09958638243716195,
+  "baseline_logreg": 0.6818097086132523,
+  "feature_ablation": [
+    {
+      "groups": "base",
+      "added": "base",
+      "n_features": 90,
+      "macro_f1": 0.6897779315973912
+    },
+    {
+      "groups": "base+derived",
+      "added": "derived",
+      "n_features": 180,
+      "macro_f1": 0.7169384460373193
+    },
+    {
+      "groups": "base+derived+temporal",
+      "added": "temporal",
+      "n_features": 197,
+      "macro_f1": 0.7193798598181682
+    },
+    {
+      "groups": "base+derived+temporal+spectral",
+      "added": "spectral",
+      "n_features": 205,
+      "macro_f1": 0.7169054785165881
+    },
+    {
+      "groups": "base+derived+temporal+spectral+chunks",
+      "added": "chunks",
+      "n_features": 225,
+      "macro_f1": 0.7120299645119155
+    },
+    {
+      "groups": "base+derived+temporal+spectral+chunks+crossaxis",
+      "added": "crossaxis",
+      "n_features": 229,
+      "macro_f1": 0.7224961276443803
+    },
+    {
+      "groups": "base+derived+temporal+spectral+chunks+crossaxis+anisotropy",
+      "added": "anisotropy",
+      "n_features": 238,
+      "macro_f1": 0.7249908372476354
+    }
+  ],
+  "model_comparison": {
+    "lgbm": {
+      "argmax": 0.7249908372476354,
+      "tuned_honest": 0.7334571702295923
+    },
+    "xgb": {
+      "argmax": 0.7332577287537848,
+      "tuned_honest": 0.7399536249139868
+    },
+    "blend": {
+      "argmax": 0.7289356877481512,
+      "tuned_honest": 0.734692196883966
+    }
+  },
+  "transition_diag": [
+    0.986,
+    0.909,
+    0.462,
+    0.44,
+    0.696,
+    0.776
+  ],
+  "adjacency_same_rate": 0.891058394160584,
+  "adjacency_chance": 0.407330673520569,
+  "smoothing_blend": {
+    "argmax_before": 0.7289356877481512,
+    "argmax_after": 0.7346498542886758,
+    "tuned_honest_after": 0.7420797708029817
+  },
+  "final_weights": [
+    1.1,
+    1.25,
+    2.5,
+    1.25,
+    0.9,
+    0.8
+  ],
+  "final_perclass_argmax": [
+    0.964,
+    0.901,
+    0.261,
+    0.691,
+    0.887,
+    0.669
+  ],
+  "final_perclass_tuned": [
+    0.965,
+    0.897,
+    0.322,
+    0.706,
+    0.896,
+    0.675
+  ]
+}

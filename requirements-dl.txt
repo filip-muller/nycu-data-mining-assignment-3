@@ -1,0 +1,5 @@
+# Extra dependencies for the GPU deep-learning pipeline (scripts/dl_*.py).
+# Install on the GPU machine in ADDITION to requirements.txt:
+#   pip install -r requirements.txt -r requirements-dl.txt
+# Install the torch build that matches your CUDA version (see pytorch.org).
+torch>=2.0
